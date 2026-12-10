@@ -1,0 +1,8 @@
+Experiment 01 - Commands / Program
+====================================
+
+1. Open Google Chrome or Microsoft Edge.
+2. Press F12 or Ctrl+Shift+I to open Developer Tools.
+3. Select the Network tab and ensure recording is active.
+4. Load a webpage such as https://example.com or a local page, then press Ctrl+R to reload.
+5. Select the main HTML document request and inspect Headers, Payload, and Response.

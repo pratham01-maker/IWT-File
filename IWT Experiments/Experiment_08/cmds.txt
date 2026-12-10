@@ -1,0 +1,40 @@
+Experiment 08 - Commands / Program
+====================================
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="IWT 26CSE0106 Course Page at Chitkara University by Gourav Kumar">
+<meta name="keywords" content="Chitkara, CSE, Web Technologies, Pratham Gupta, HTML5">
+<meta name="author" content="Pratham Gupta">
+<link rel="icon" type="image/png" href="favicon.png">
+<title>IWT Course | Chitkara CSE</title>
+</head>
+<body>
+<header>
+<h1>Web Technologies (26CSE0106)</h1>
+<p>Chitkara University School of Engineering</p>
+</header>
+<main>
+<section>
+<h2>About the Course</h2>
+<p>This course covers the fundamentals of HTML5 structure, CSS styling, Bootstrap components, and website hosting.</p>
+</section>
+<article>
+<h2>Key Learnings</h2>
+<ul>
+<li>Semantic HTML tags</li>
+<li>CSS Box Model and Flexbox</li>
+<li>Bootstrap Grid System</li>
+</ul>
+</article>
+</main>
+<footer>
+<p>&copy; 2026 Chitkara University | Pratham Gupta (2610990270)</p>
+</footer>
+</body>
+</html>
+
+Required asset referenced by this program: favicon.png (not supplied separately in the source file).

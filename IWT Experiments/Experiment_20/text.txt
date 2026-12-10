@@ -1,0 +1,7 @@
+Experiment 20
+=============
+
+Aim: A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Theory / Procedure:
+Errors Identified via Browser DevTools & W3C Validator: 1) Unclosed <a> and <section> tags caused layout breakage in the Elements panel. 2) Missing semicolons and misspelled CSS properties (e.g., align-item instead of align-items) showed warning icons in the Styles pane. 3) Broken href paths caused 404 errors in the Console/Network tab. 4) Validated the corrected code using validator.w3.org and jigsaw.w3.org/css-validator with 0 errors.
